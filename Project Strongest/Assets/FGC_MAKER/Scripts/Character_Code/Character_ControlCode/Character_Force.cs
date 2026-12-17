@@ -22,7 +22,6 @@ public class Character_Force : MonoBehaviour
     Vector3 newPos = new Vector3(myRB.transform.position.x + 2, myRB.transform.position.y, myRB.transform.position.z);
     myRB.transform.position = Vector3.Slerp(curPos, newPos, 1f);*/
     #endregion
-    [SerializeField] private InGameCameraController camController;
     [SerializeField] private Character_Base _base;
     [SerializeField] private float xVal, yVal;
     [SerializeField] bool isFrozen;

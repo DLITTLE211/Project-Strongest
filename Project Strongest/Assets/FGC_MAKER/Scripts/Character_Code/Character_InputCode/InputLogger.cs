@@ -21,16 +21,7 @@ public class InputLogger
     {
         for (int i = 0; i < itemInfo.Count; i++)
         {
-            if (i == 0) 
-            {
-                string stringMessage = itemInfo[0];
-                textObject[0].SetText(stringMessage);
-            }
-            else 
-            {
-                string stringMessage = itemInfo[i];
-                textObject[i].SetText(stringMessage);
-            }
-        }
-    }
+            string stringMessage = itemInfo[i];
+            textObject[i].SetText(stringMessage);
+        }    }
 }

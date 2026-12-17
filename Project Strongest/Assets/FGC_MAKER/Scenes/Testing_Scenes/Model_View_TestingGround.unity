@@ -7585,6 +7585,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4439613896771483204}
   - component: {fileID: 4439613896771483205}
+  - component: {fileID: 4439613896771483206}
   m_Layer: 7
   m_Name: YujiroHanma_Prefab
   m_TagString: Untagged
@@ -10007,6 +10008,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _myanim: {fileID: 6563060246362207466}
   currentanimName: 
+--- !u!65 &4439613896771483206
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2619550514794443456}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.3875108, y: 2.48108, z: 1}
+  m_Center: {x: -0.2462995, y: 1.2167189, z: 0}
 --- !u!1 &4468883291277567131
 GameObject:
   m_ObjectHideFlags: 0
@@ -12828,7 +12850,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6563060246362207465}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: e4d2faeb3071f90449a2d56962007d8f, type: 2}
   m_CullingMode: 0
